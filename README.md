@@ -105,8 +105,6 @@ Python и библиотеки устанавливаются внутри ко�
 
 ### 1. Клонировать репозиторий
 
-Замените `USERNAME` и `REPOSITORY` на владельца и название GitHub-репозитория:
-
 ```bash
 git clone https://github.com/Artem-Prokhorov-A/DataEngineeringHw.git DataEngineeringHw
 cd DataEngineeringHw
