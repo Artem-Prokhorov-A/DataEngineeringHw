@@ -77,7 +77,7 @@ PostgreSQL и Jupyter описаны в `docker-compose.yml`. Образ Jupyter
 ## Состав решения
 
 ```text
-hw/hw1/
+DataEngineeringHw/
 ├── README.md
 ├── .gitignore
 ├── .dockerignore
@@ -108,7 +108,7 @@ Python и библиотеки устанавливаются внутри ко�
 Замените `USERNAME` и `REPOSITORY` на владельца и название GitHub-репозитория:
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git DataEngineeringHw
+git clone https://github.com/Artem-Prokhorov-A/DataEngineeringHw.git DataEngineeringHw
 cd DataEngineeringHw
 ```
 
